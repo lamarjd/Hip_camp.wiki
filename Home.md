@@ -14,7 +14,7 @@ Hi-Camp is a destination website designed for the adventurous spirit. Explore th
 * All users are able to browse (read) the hosted / available camping locations.
 * Logged in users can host (create) a spot for others to book.
 * Logged in users who are hosting spots can edit the booking info (edit).
-* Logged in users who are hosting can choose to delete their spot from the bookings (delete).
+* Logged in users who are hosting can choose to delete their spot from the site (delete).
 
 
 # 3. Reviews 
@@ -23,21 +23,23 @@ Hi-Camp is a destination website designed for the adventurous spirit. Explore th
 * Reviews can be edited by the user who wrote it (edit).
 * Reviews can be deleted by the user who created it (delete).
 
-# 4. WishList
-* Logged in users can add items to a wishlist for purchase at a later time.
-* Only logged in / registered user wishlists will persist.
+# 4. Bookings
+* Users can view spots and see the dates they're available to be booked (read).
+* Logged in users can select a spot and reserve it for the selected dates (create).
+* Logged in users can update or edit the dates they wish to stay (edit).
+* logged in users can remove their spot from being able to be booked (delete).
+
+# 5. WishList
+* Logged in users can add spots to a wishlist for viewing / booking at a later time.
+  * Only logged in / registered user wishlists will persist.
 * Logged in users can add items from their wishlist to the cart, or remove them from the wishlist.
 
 # Bonus Features
 
-# 5. Search
+# 6. Search
 * Users can search the store products using keywords in the search bar.
 * If their search does not match any specific item, they are notified that the item is not in stock.
 
-# 6. Product Reviews
-* All items will have a review associated with them.
-* Logged in / registered users can review items in the store.
 
-# 7. Order History
-* As a logged in user, I can view previous orders I have purchased
+
 
