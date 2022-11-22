@@ -37,23 +37,25 @@
       * So that I can easily log out to keep my information secure.
 
 
-## Products
+## Spots
      
-* As an authorized OR unauthorized user, at `/:deptId/productId`,  I can browse the website for tools and supplies, view details of any item, and add any item to the cart. I can browse all departments and see what items are available for either a new construction project or repairs I need to make at home. Once complete with browsing and adding the needed items to my cart, I can view all items I have added to the cart with the "cart" button in the navigation bar and be redirected to at `/cart` where I can then purchase those items.    
+* As an authorized OR unauthorized user, at `/spots`,  I can browse the website for all spots that exist, regardless of availability. I can browse all locations and see the reviews for each spot, view pictures.
+  * Only a logged in user is able to book a spot.
+* As a logged in user, I can input the dates I'd like to stay at the location of choice. If the location isn't already booked, I can book it and lock in that spot with my details.
+* As a logged in user, I can host a location that I own to the website by adding pictures, description, location, and allow other users to book it.    
 
-## Cart
+## Reviews
 
-* As an authorized OR unauthorized user, I can add any item to my shopping cart via a "Add to Cart" button displayed on each item. From any page on the application, I can view my cart and see all the items I have added by clicking the cart button, which will bring me to `/cart`. I can review the items I've added, click on them to see their details, update the quantity of each item, and remove items from the cart.
-  * The cart will also display the subtotal for the selected items as well and the grand total, which factors in sales tax.  
-  * An unauthorized user cannot checkout or complete the purchase of the items without signing up for an account first. 
-* As an authorized user, I will be able to purchase the items in my cart underneath the Grand Total display via a "Checkout" button. I will receive a confirmation of my purchase and be redirected back to the home page.
+* As an authorized OR unauthorized user, I can see the reviews associated with each spot. 
+* As a logged in user, I can leave a review for places that I have visited. I can give it a simple rating and leave a comment on each review.
+ * I can edit or delete my review as needed.
 
 ## Search
 
-* As an authorized OR unauthorized user, I can search all products using certain letters, words, or combination of words, letters, or any character. The search bar will be at the top of the page in the navigation bar. The grouping of products will change based on the search results.  The search arguments, in the search bar, will persist after the search is made, and I can update the character input as needed to modify, or fine tune the search.
+* As an authorized OR unauthorized user, I can search all locations using certain letters, words, or combination of words, letters, or any character. The search bar will be at the top of the page in the navigation bar. The grouping of spots will change based on the search results.  The search arguments, in the search bar, will persist after the search is made, and I can update the character input as needed to modify, or fine tune the search.
 
 ## WishList
 
-* As an authorized user, there will be times I'm looking for specific items, but I find a different item that looks like I could use, but I'm not necessarily ready to purchase it at this moment. I will be able to save the item for purchasing later via an " Add to WishList" button that is displayed on each item.
-  * I can then click on the "Wishlist" in the navigation bar to view all items I've added to my wishlist. Within my wishlist, I can select and add any item to my cart, update the quantity, or delete items from my wishlist.
+* As an authorized user, there will be times I'm looking for specific spots in a location, but I may find a different spot that looks like I would like to visit in the future. I will be able to save the spot for booking later via an "Add to WishList" button that is displayed on each item.
+  * I can then click on the "Wishlist" in the navigation bar to view all spots I've added to my wishlist. Within my wishlist, I can select and add any item to my booking, update the list, or delete any spot from my wishlist.
   * The Wishlist feature will only be activated for signed in users/member. If I try to click on the "Wishlist" button in the navigation bar, I will receive a prompt saying that I must be a logged in user to user to take advantage of this wonderful feature. 
