@@ -1,6 +1,6 @@
 Welcome to the Hip_camp wiki!
 
-Hi-Camp is a destination website designed for the adventurous spirit. Explore the great outdoors by booking or hosting exclusive camping spots around the world.
+Hip-Camp is a destination website designed for the adventurous spirit. Explore the great outdoors by booking or hosting exclusive camping spots around the world.
 
 # 1. New account creation, log in, log out, and guest/demo login
 
